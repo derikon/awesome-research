@@ -33,6 +33,7 @@
 + [Web of Science](https://webofknowledge.com) - Web of Science.
 + [arXiv.org](https://arxiv.org/) - Open access to 1,500,749 e-prints in the fields of physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering and systems science, and economics.
 + [Springer](https://link.springer.com/) - Providing researchers with access to millions of scientific documents from journals, books, series, protocols, reference works and proceedings.
++ [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - Hosted MCP server for searching scientific papers with full-text experimental data. 50 free searches, SSE + Streamable HTTP endpoints.
 
 #### Computer Science
 
